@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tasks · StudyMate</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+
+    <div id="page">
+      <div class="card">
+        <div class="card-head" style="flex-wrap:wrap">
+          <div class="inline-form">
+            <select id="filter-status">
+              <option value="open">Open tasks</option>
+              <option value="all">All tasks</option>
+              <option value="done">Completed</option>
+              <option value="overdue">Overdue</option>
+            </select>
+            <select id="filter-subject"><option value="">All subjects</option></select>
+            <select id="filter-priority">
+              <option value="">Any priority</option>
+              <option value="high">High</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" id="add-task">+ Add task</button>
+        </div>
+
+        <div id="task-count" class="muted" style="padding:12px 20px 0;font-size:13px"></div>
+        <div id="tasks-body"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/pages/tasks.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login · StudyMate</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="auth">
+  <!-- left: product panel -->
+  <section class="auth-side">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 10v5c0 1.5 2.2 3 5 3s5-1.5 5-3v-5"/></svg>
+      </div>
+      <div><div class="brand-name" style="color:#fff">StudyMate</div><div class="brand-sub" style="color:#c9c9f7">Student study planner</div></div>
+    </div>
+
+    <div class="hero">
+      <h1>Plan your week.<br>Finish what matters.</h1>
+      <p class="lead">StudyMate keeps your subjects, tasks and study sessions in one place, and shows how far you have got.</p>
+
+      <div class="feature"><span class="tick">&#10003;</span><div>Subjects &amp; tasks<small>Deadlines, priority and reminders</small></div></div>
+      <div class="feature"><span class="tick">&#10003;</span><div>Weekly study schedule<small>No overlapping sessions</small></div></div>
+      <div class="feature"><span class="tick">&#10003;</span><div>Progress tracking<small>Completion % per subject</small></div></div>
+    </div>
+
+    <p style="font-size:12px;color:#b9b9f2">Course project &middot; Software Engineering</p>
+  </section>
+
+  <!-- right: login / register -->
+  <section class="auth-form-wrap">
+    <div class="auth-card">
+      <h2 id="auth-title">Welcome back</h2>
+      <p class="sub" id="auth-sub">Log in to open your study dashboard.</p>
+
+      <div class="tabs">
+        <button type="button" id="tab-login" class="on">Log in</button>
+        <button type="button" id="tab-register">Create account</button>
+      </div>
+
+      <div class="form-error" id="auth-error"></div>
+
+      <form id="auth-form" autocomplete="on">
+        <div class="field" id="name-field" style="display:none">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Sara Ahmed">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="At least 6 characters" autocomplete="current-password" required>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit" id="auth-submit">Log in</button>
+      </form>
+
+      <div class="divider">or</div>
+
+      <button class="btn btn-block" type="button" id="demo-btn">Open the demo with sample data</button>
+      <p class="auth-foot" style="margin-top:10px">
+        Sample student: <code>demo@studymate.app</code> / <code>studymate123</code>
+      </p>
+
+      <p class="auth-foot" id="conn-hint">
+        Backend: <code id="api-url">http://127.0.0.1:5000</code>
+      </p>
+    </div>
+  </section>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/pages/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard · StudyMate</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+
+    <div id="page">
+      <div class="grid g4" id="stats">
+        <div class="card stat"><div class="skel" style="width:60%"></div></div>
+        <div class="card stat"><div class="skel" style="width:60%"></div></div>
+        <div class="card stat"><div class="skel" style="width:60%"></div></div>
+        <div class="card stat"><div class="skel" style="width:60%"></div></div>
+      </div>
+
+      <div class="grid mt16" style="grid-template-columns: 1.5fr 1fr; align-items: start">
+        <!-- left column: today's plan and the task list -->
+        <div class="grid" style="align-content: start">
+          <div class="card">
+            <div class="card-head">
+              <h2>Today's study schedule</h2>
+              <a class="btn btn-sm" href="schedule.html">Open schedule</a>
+            </div>
+            <div id="today-list"><div style="padding:16px 20px"><div class="skel" style="width:70%"></div></div></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Upcoming tasks</h2>
+              <a class="btn btn-sm" href="tasks.html?new=1">+ Add task</a>
+            </div>
+            <div id="upcoming-tasks"><div style="padding:16px 20px"><div class="skel" style="width:70%"></div></div></div>
+          </div>
+        </div>
+
+        <!-- right column: progress and reminders -->
+        <div class="grid" style="align-content: start">
+          <div class="card">
+            <div class="card-head">
+              <h2>Overall progress</h2>
+              <a class="btn btn-sm" href="progress.html">Details</a>
+            </div>
+            <div class="card-pad" id="progress-card" style="text-align:center"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Next reminders</h2>
+              <a class="btn btn-sm" href="reminders.html">All reminders</a>
+            </div>
+            <div id="upcoming-reminders"><div style="padding:16px 20px"><div class="skel" style="width:70%"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/shell.js"></script>
+<script src="js/pages/dashboard.js"></script>
+</body>
+</html>
