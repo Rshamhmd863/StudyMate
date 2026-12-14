@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin · Users</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+
+    <div id="page">
+
+      <div class="grid g4" id="admin-stats"></div>
+
+      <div class="card mt16">
+        <div class="card-head">
+          <h2>All users</h2>
+          <div class="inline-form">
+            <input id="user-search" placeholder="Search name or email" style="min-width:230px">
+          </div>
+        </div>
+        <div id="users-body"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="../js/config.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/shell.js"></script>
+<script src="../js/pages/admin-users.js"></script>
+</body>
+</html>

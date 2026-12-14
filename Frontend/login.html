@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin login · StudyMate</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="auth">
+  <section class="auth-side" style="background:linear-gradient(150deg,#1f2937 0%,#111827 60%,#0b1020 100%)">
+    <div class="brand">
+      <div class="brand-mark" style="background:rgba(255,255,255,.14)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg>
+      </div>
+      <div><div class="brand-name" style="color:#fff">StudyMate Admin</div><div class="brand-sub" style="color:#9ca3af">Administration panel</div></div>
+    </div>
+
+    <div class="hero">
+      <h1>Manage users,<br>subjects and reports.</h1>
+      <p class="lead">Only administrators can open this area. From here you can view every account, keep the subject list clean and read usage reports.</p>
+      <div class="feature"><span class="tick">&#10003;</span><div>Users<small>Edit, deactivate or delete an account</small></div></div>
+      <div class="feature"><span class="tick">&#10003;</span><div>Subjects<small>Add, edit or remove subjects across all users</small></div></div>
+      <div class="feature"><span class="tick">&#10003;</span><div>Reports<small>Usage, tasks and progress totals</small></div></div>
+    </div>
+
+    <p style="font-size:12px;color:#9ca3af">Course project &middot; Software Engineering</p>
+  </section>
+
+  <section class="auth-form-wrap">
+    <div class="auth-card">
+      <h2>Admin login</h2>
+      <p class="sub">Sign in with an administrator account.</p>
+
+      <div class="form-error" id="admin-error"></div>
+
+      <form id="admin-form">
+        <div class="field">
+          <label for="email">Admin email</label>
+          <input id="email" type="email" value="admin@studymate.app" autocomplete="username">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" value="admin123" autocomplete="current-password">
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">Log in as admin</button>
+      </form>
+
+      <p class="auth-foot" style="margin-top:14px">
+        Default admin: <code>admin@studymate.app</code> / <code>admin123</code>
+      </p>
+      <p class="auth-foot"><a href="../index.html">&larr; Back to the student login</a></p>
+    </div>
+  </section>
+</div>
+
+<script src="../js/config.js"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/demo-data.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/pages/admin-login.js"></script>
+</body>
+</html>
