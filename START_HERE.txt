@@ -1,0 +1,18 @@
+StudyMate - run everything (Windows)
+
+Terminal 1  (backend)
+  cd StudyMate_Backend
+  python -m venv venv
+  venv\Scripts\activate
+  pip install -r requirements.txt
+  python app.py                      -> http://127.0.0.1:5000
+
+Terminal 2  (demo data, optional)
+  cd studymate-frontend
+  python scripts\seed_demo_data.py   -> student: sara@studymate.app / studymate123
+
+Terminal 3  (frontend)
+  cd studymate-frontend
+  python -m http.server 8000         -> open http://localhost:8000
+
+Admin: http://localhost:8000/admin/login.html   admin@studymate.app / admin123
